@@ -1,104 +1,65 @@
 # Bank Management System
 
-A console-based Bank Management System developed using Python to simulate basic banking operations. This project demonstrates object-oriented programming, file handling, data persistence, and input validation.
-
-## Overview
-
-The Bank Management System allows users to create bank accounts and perform essential banking operations through a menu-driven interface. It was developed to apply Python programming fundamentals to a practical banking use case.
+A menu-driven banking application built with Python. The project uses object-oriented programming and JSON file handling to practise how a small application stores and updates user records.
 
 ## Features
 
-- **Create Account:** Create a new bank account with customer details.
-- **Account Validation:** Validate customer age and PIN during account creation.
-- **Deposit Money:** Deposit money into an existing account.
-- **Withdraw Money:** Withdraw money from an account.
-- **Update Account Details:** Modify existing customer information.
-- **JSON Data Storage:** Store and retrieve account records using `data.json`.
-- **Object-Oriented Design:** Organize banking operations using Python classes and methods.
+- Create a bank account with basic age and PIN validation
+- Deposit and withdraw money
+- View account details
+- Update account information
+- Delete an account
+- Save records in a local JSON file
 
-## Technologies Used
+## Tech Stack
 
 - Python
-- Object-Oriented Programming (OOP)
+- Object-oriented programming
 - JSON
-- File Handling
+- File handling
 
 ## Project Structure
 
 ```text
 bank-management/
-├── main.py
+├── project.py
 ├── data.json
 └── README.md
 ```
 
-Update the filenames above if your repository uses a different structure.
+## Run Locally
 
-## Getting Started
+1. Clone this repository:
 
-### Prerequisites
+   ```bash
+   git clone https://github.com/AbdulAahad-innov8/bank-management.git
+   ```
 
-- Python 3 installed on your system
-- Git (optional)
+2. Open the project directory:
 
-### Installation
+   ```bash
+   cd bank-management
+   ```
 
-**1. Clone the repository**
+3. Run the application:
 
-```bash
-git clone https://github.com/AbdulAahad-innov8/bank-management.git
-```
+   ```bash
+   python project.py
+   ```
 
-**2. Navigate to the project directory**
+## Concepts Practised
 
-```bash
-cd bank-management
-```
+- Classes and objects
+- Methods and object-oriented program structure
+- Reading and writing JSON data
+- Working with files using Python
+- Basic input validation and conditional logic
 
-**3. Run the program**
+## Note
 
-Replace `main.py` with your actual entry-point filename if necessary.
-
-```bash
-python main.py
-```
-
-## How It Works
-
-1. Run the program in the terminal.
-2. Select an operation from the available menu.
-3. Enter the required account details.
-4. Perform banking operations such as depositing or withdrawing money.
-5. Account records are stored and retrieved using JSON file handling.
-
-## Concepts Practiced
-
-- Python fundamentals and control flow
-- Classes, objects, and methods
-- Lists and dictionaries
-- JSON serialization and deserialization
-- File handling and data persistence
-- Input validation and error handling
-- Modular and reusable code
-
-## Future Improvements
-
-- Add transaction history and account statements.
-- Improve authentication and PIN security.
-- Implement transaction receipts.
-- Strengthen error handling and input validation.
-- Add automated tests for banking operations.
-- Develop a graphical user interface.
+This is an educational console project. It is not a production banking system and does not implement secure authentication or real financial transactions. Use only dummy data in the local JSON file.
 
 ## Author
 
-**Abdul Aahad**
-
-B.Tech Computer Science and Engineering
-
-GitHub: [AbdulAahad-innov8](https://github.com/AbdulAahad-innov8)
-
----
-
-This project was developed to strengthen Python programming skills and practical understanding of object-oriented programming.
-
+**Abdul Aahad**  
+[GitHub Profile](https://github.com/AbdulAahad-innov8)
