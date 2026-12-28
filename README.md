@@ -47,6 +47,16 @@ bank-management/
    python project.py
    ```
 
+## Screenshots
+
+### Terminal Demo
+
+![Bank Management System terminal screenshot 1](Screenshot%202026-12-27%20211550.png)
+
+![Bank Management System terminal screenshot 2](Screenshot%202026-12-27%20211648.png)
+
+![Bank Management System terminal screenshot 3](Screenshot%202026-12-27%20211711.png)
+
 ## Concepts Practised
 
 - Classes and objects
